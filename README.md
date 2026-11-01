@@ -12,5 +12,5 @@ Desenvolvimento de uma infraestrutura de rede simulada em GNS3 para um campus un
 
 | Ficheiro | Descrição |
 | --- | --- |
-| `Relatório-PBL-Grupo3.pdf` | Relatório do projeto: escolhas técnicas e arquiteturais, com as respetivas justificações |
+| `Relatório-PBL-Grupo3_.pdf` | Relatório do projeto: escolhas técnicas e arquiteturais, com as respetivas justificações |
 | `rede-campus-notas.md` | Comandos e configurações aplicados nos routers, switches e servidores |
