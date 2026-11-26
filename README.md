@@ -1,7 +1,7 @@
-# Projeto PBL – Arquitetura de rede e serviços num campus universitário
+# Projeto PBL - Arquitetura de rede e serviços num campus universitário
 
 **Unidade curricular:** Comunicação de Dados II e Redes e Segurança de Redes e Sistemas
-**Curso:** Licenciatura em Informática, Universidade da Maia
+**Curso:** Licenciatura em Informática, Universidade da Maia (UMAIA)
 **Grupo 3:** Felipe Castilho (a047152), Juliana Moreira (a047188), Marta Vieira (a046756)
 
 ## Tema
